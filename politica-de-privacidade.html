@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Política de Privacidade do aplicativo Compra do Mês</h1>
-<p class="meta">Última atualização: 24 de dezembro de 2026</p>
+<p class="meta">Última atualização: 28 de dezembro de 2026</p>
 
 <p>O <strong>Compra do Mês</strong> ("Compra do Mês: Lista+Promoções") é um aplicativo de lista de compras para Android, publicado por Carlos Alexandre Sousa. Esta página explica, em linguagem simples, quais informações o aplicativo usa, para quê e com quem elas são compartilhadas.</p>
 
@@ -24,11 +24,13 @@
   <li><strong>Suas listas, itens, preços e histórico de compras ficam só no seu aparelho.</strong> Nada do que você escreve é enviado para nós.</li>
   <li>O aplicativo é gratuito e se mantém com anúncios do <strong>Google AdMob</strong>. Para mostrá-los, o Google pode usar o identificador de publicidade do aparelho, conforme o seu consentimento.</li>
   <li>Para saber quantas pessoas instalaram o aplicativo a partir dos nossos anúncios no Facebook e no Instagram, o aplicativo avisa a <strong>Meta</strong> quando é instalado e quando é aberto. Nada das suas listas vai junto.</li>
+  <li>Para saber quais telas do aplicativo são mais usadas, ele registra no <strong>Google Analytics</strong> que telas foram abertas e por quanto tempo. Nada do que você escreve nas listas vai junto.</li>
+  <li>Os <strong>avisos de promoções</strong> (notificações) são opcionais: só existem se você disser que quer, e são enviados pelo serviço <strong>OneSignal</strong>.</li>
   <li>A localização é pedida <strong>apenas na aba Promoções</strong>, se você quiser ver a distância até as lojas, e é usada no próprio aparelho.</li>
 </ul>
 
 <h2>1. Dados que ficam no aparelho</h2>
-<p>Listas de compras, itens, quantidades, preços, compras finalizadas, categorias aprendidas e as preferências (tamanho das letras, agrupar por corredor, manter a tela ligada, cidade das promoções) são gravados em um banco de dados local, dentro da área privada do aplicativo. Esses dados não são enviados a servidores nossos nem de terceiros. Se você desinstalar o aplicativo, eles são apagados junto.</p>
+<p>Listas de compras, itens, quantidades, preços, compras finalizadas, categorias aprendidas e as preferências (tamanho das letras, agrupar por corredor, manter a tela ligada, cidade das promoções) são gravados em um banco de dados local, dentro da área privada do aplicativo. Esses dados não são enviados a servidores nossos nem de terceiros, com uma única exceção: a cidade das promoções, se você ligar os avisos (seção 5). Se você desinstalar o aplicativo, eles são apagados junto.</p>
 <p>Quando você usa <strong>Enviar</strong> ou <strong>Exportar listas em CSV</strong>, o texto ou arquivo é entregue ao aplicativo que você escolher (WhatsApp, e-mail, etc.). A partir daí vale a política de privacidade desse aplicativo.</p>
 
 <h2>2. Anúncios (Google AdMob)</h2>
@@ -50,35 +52,56 @@
 <p>Essas informações são tratadas pela Meta conforme a <a href="https://www.facebook.com/privacy/policy/">Política de Privacidade da Meta</a>. A Meta as usa para medir o resultado dos anúncios e pode usá-las para escolher os anúncios que mostra a você no Facebook e no Instagram, de acordo com as configurações da sua conta nesses serviços. O SDK também pode usar os recursos de medição de anúncios do próprio Android, quando o aparelho os oferece.</p>
 <p>Para que o identificador de publicidade não seja enviado, você pode redefini-lo ou excluí-lo nas configurações do Android (Google → Anúncios). Nas configurações da sua conta do Facebook ou do Instagram é possível desligar o uso da sua atividade em outros aplicativos para anúncios.</p>
 
-<h2>4. Localização</h2>
+<h2>4. Uso do aplicativo (Google Analytics)</h2>
+<p>Para decidir o que melhorar e onde colocar os anúncios sem atrapalhar, o aplicativo usa o Google Analytics para Firebase. Ele registra:</p>
+<ul>
+  <li>quais telas foram abertas, por quanto tempo e com que frequência (por exemplo "Minhas listas", "Promoções", "Ajustes");</li>
+  <li>seis ações, sem o conteúdo delas: criar uma lista, terminar uma compra, abrir uma promoção, abrir a página de uma loja, colocar uma promoção na lista e assistir ao vídeo dos 30 minutos sem anúncios. Nas ações de promoção vai junto o código da loja, que é uma informação pública do nosso arquivo de promoções;</li>
+  <li>um identificador aleatório desta instalação do aplicativo, criado pelo próprio Analytics, e dados técnicos: informações do aparelho e do sistema (como modelo e versão do Android), a versão do aplicativo e a região aproximada, estimada pelo endereço IP.</li>
+</ul>
+<p><strong>O que não vai:</strong> nomes de listas ou de itens, preços, o valor das suas compras do mês, o histórico de compras e a sua localização. A compra "Tirar os anúncios" também não é registrada no Analytics. O Analytics deste aplicativo não usa o identificador de publicidade e está com os recursos de publicidade personalizada desligados.</p>
+<p>A medição começa desligada e só é ligada depois da etapa de consentimento do primeiro acesso. Onde a lei exige um formulário de consentimento para os anúncios (como na Europa), ela fica desligada. Essas informações são tratadas pelo Google conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+<h2>5. Avisos de promoções (OneSignal)</h2>
+<p>O aplicativo pode avisar, por notificação, quando chegarem promoções novas. Isso é opcional: os avisos só são ligados se você disser que quer, e podem ser desligados a qualquer momento nos Ajustes do aplicativo ou nas configurações do Android. Enquanto você não aceitar, nada é enviado ao OneSignal.</p>
+<p>Com os avisos ligados, o serviço OneSignal recebe:</p>
+<ul>
+  <li>o endereço de notificação do aparelho (o código do Firebase Cloud Messaging, do Google, que é quem entrega a notificação no Android) e um identificador criado pelo OneSignal;</li>
+  <li>a <strong>cidade</strong> que você escolheu na aba Promoções, para o aviso de uma cidade ir só para quem é dela;</li>
+  <li>dados técnicos e de uso: modelo do aparelho, versão do Android, idioma, fuso horário, operadora, país, versão do aplicativo, endereço IP, quando o aplicativo foi aberto e por quanto tempo, e se as notificações estão permitidas.</li>
+</ul>
+<p>Nada das suas listas vai para o OneSignal, e a localização do aparelho não é enviada a ele. Essas informações são tratadas conforme a <a href="https://onesignal.com/privacy_policy">Política de Privacidade do OneSignal</a>.</p>
+
+<h2>6. Localização</h2>
 <p>Na aba <strong>Promoções</strong> você pode tocar em "Mostrar a distância até as lojas". Só então o aplicativo pede a permissão de <strong>localização aproximada</strong> e lê a posição do aparelho, com precisão baixa, para calcular a distância até cada loja. Esse cálculo é feito no próprio aparelho; a posição não é gravada nem enviada para nós. Sem a permissão, as promoções aparecem do mesmo jeito, apenas sem a distância.</p>
 <p>Enquanto a permissão de localização estiver concedida ao aplicativo, o SDK do Google Mobile Ads também pode usá-la para os anúncios, dentro das regras do Google. Você pode revogar a permissão a qualquer momento em Configurações do Android → Aplicativos → Compra do Mês → Permissões.</p>
 
-<h2>5. Promoções</h2>
+<h2>7. Promoções</h2>
 <p>As promoções são um arquivo público, publicado por nós, baixado pela internet quando você abre a aba Promoções. Esse download não envia nenhum dado seu além do que qualquer acesso à internet envia (como o endereço IP ao servidor que hospeda o arquivo, atualmente o GitHub Pages, sujeito à <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">política de privacidade do GitHub</a>). As promoções que você marca em um item ficam gravadas só no aparelho.</p>
 
-<h2>6. Compra dentro do aplicativo</h2>
+<h2>8. Compra dentro do aplicativo</h2>
 <p>A compra "Tirar os anúncios" é processada pelo <strong>Google Play</strong>. Não temos acesso aos seus dados de pagamento; o aplicativo recebe apenas a confirmação de que a compra foi feita, que fica gravada no aparelho para desligar os anúncios. A restauração ("Restaurar compras") consulta o Google Play usando a sua conta do Google, conforme os <a href="https://policies.google.com/privacy">termos do Google</a>.</p>
 
-<h2>7. Permissões usadas</h2>
+<h2>9. Permissões usadas</h2>
 <ul>
-  <li><strong>Internet</strong>: anúncios, mensagem de consentimento, contagem de instalações, download das promoções e compra no app.</li>
+  <li><strong>Internet</strong>: anúncios, mensagem de consentimento, contagem de instalações, medição de uso, avisos, download das promoções e compra no app.</li>
+  <li><strong>Notificações</strong>: avisos de promoções, só se você aceitar. Junto com ela vêm as permissões que o Android pede para a notificação chegar e aparecer (receber mensagens do Firebase, vibrar, acordar o aparelho e mostrar o número de avisos no ícone).</li>
   <li><strong>Identificador de publicidade</strong>: usado pelo Google para os anúncios e pela Meta para a contagem de instalações.</li>
   <li><strong>Origem da instalação</strong> (Google Play): para saber se a instalação veio de um anúncio nosso.</li>
   <li><strong>Localização aproximada</strong>: distância até as lojas, só quando você pedir.</li>
   <li><strong>Manter a tela ligada</strong>: opcional, nos Ajustes, para a tela não apagar enquanto você faz compras.</li>
 </ul>
 
-<h2>8. Crianças</h2>
+<h2>10. Crianças</h2>
 <p>O aplicativo não é dirigido a menores de 13 anos e não coleta conscientemente informações de crianças.</p>
 
-<h2>9. Seus direitos (LGPD)</h2>
-<p>Como não guardamos dados pessoais seus em nossos servidores, não há dados a consultar, corrigir ou apagar do nosso lado: tudo o que o aplicativo guarda está no seu aparelho, sob o seu controle, e some ao desinstalá-lo. Para os dados tratados pelo Google (anúncios e compra) e pela Meta (contagem de instalações), use os canais de cada empresa indicados acima. Se tiver qualquer dúvida sobre esta política ou quiser exercer um direito previsto na Lei Geral de Proteção de Dados (Lei 13.709/2018), fale com a gente pelo contato abaixo.</p>
+<h2>11. Seus direitos (LGPD)</h2>
+<p>Como não guardamos dados pessoais seus em nossos servidores, não há dados a consultar, corrigir ou apagar do nosso lado: tudo o que o aplicativo guarda está no seu aparelho, sob o seu controle, e some ao desinstalá-lo. Para os dados tratados pelo Google (anúncios, medição de uso e compra), pela Meta (contagem de instalações) e pelo OneSignal (avisos), use os canais de cada empresa indicados acima. Se tiver qualquer dúvida sobre esta política ou quiser exercer um direito previsto na Lei Geral de Proteção de Dados (Lei 13.709/2018), fale com a gente pelo contato abaixo.</p>
 
-<h2>10. Mudanças nesta política</h2>
+<h2>12. Mudanças nesta política</h2>
 <p>Se esta política mudar, a nova versão será publicada neste mesmo endereço, com a data de atualização no topo.</p>
 
-<h2>11. Contato</h2>
+<h2>13. Contato</h2>
 <p>Carlos Alexandre Sousa<br>
 E-mail: <a href="mailto:carloalexandresousa@gmail.com">carloalexandresousa@gmail.com</a></p>
 </body>
